@@ -16,7 +16,6 @@ docker run --rm -it ^
   -v "%CD%":/workspace ^
   -v freebuff-config:/root/.config/manicode ^
   -w /workspace ^
-  node:22-bookworm-slim ^
-  sh -c "apt update && apt install -y --no-install-recommends git ca-certificates && npm i -g freebuff && freebuff"
+  freebuff-sandbox:latest
 
 endlocal
