@@ -1,0 +1,14 @@
+# Helyi titkok és környezeti fájlok
+.env
+.env.*
+*.local
+
+# Naplók és ideiglenes fájlok
+*.log
+*.tmp
+
+# Operációs rendszer és szerkesztő maradványai
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
